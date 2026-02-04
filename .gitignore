@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+
+# PyCharm settings
+.idea/
+
+# macOS files (if you ever switch computers)
+.DS_Store
+
+# Logs
+*.log
+
+# SQLite database (when you add it later)
+*.db
